@@ -1,2 +1,2 @@
 # DTSC2302_Project3
-Test
+Final project for 2302. Used environmental features in neighborhood profile areas (NPAs) to determine house prices. The database file sets up multiple data frames using csv files downloaded from a public database for Mecklenburg County. The regression file contains EDA of these data, and a best model fit was chosen to determine a home's price given a certain feature was present. The classification file tries to determine a home's price range based on those same environmental features. Individual work was on the database file and regression file. 
